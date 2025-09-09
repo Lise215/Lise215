@@ -5,7 +5,9 @@
 - <b><a href ="https://www.credly.com/badges/728489a3-3cb6-4840-8e13-947892d761dd" target="_blank">CompTIA Security+ CE</a></b>
 - <b><a href="https://www.credly.com/badges/3ac9a497-9d97-4998-9908-37475c97084b" target="_blank">CompTIA Network+ CE</a><b/>
 
+<h2>💻 Projects:</h2>
 
+- <b>[AWS EC2 Instance Configuration + RDP Connection](https://github.com/Lise215/AWS-EC2-Manual-RDP?tab=readme-ov-file#manual-aws-ec2-instance-configuration--rdp-connection)</b>
 
 <!--
 <h2>💻 Software Development Projects:</h2>
