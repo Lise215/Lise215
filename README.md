@@ -8,7 +8,7 @@
 
 <h2>💻 Projects:</h2>
 <!-- - <b>[Microsoft Powershell User Creation](https://github.com/Lise215/AWS-EC2-Manual-RDP?tab=readme-ov-file#manual-aws-ec2-instance-configuration--rdp-connection)</b> -->
-- <b>[AWS EC2 Instance Configuration + RDP Connection](https://github.com/Lise215/AWS-EC2-Manual-RDP?tab=readme-ov-file#manual-aws-ec2-instance-configuration--rdp-connection)</b>
+<b><a href ="https://github.com/Lise215/AWS-EC2-Manual-RDP?tab=readme-ov-file#manual-aws-ec2-instance-configuration--rdp-connection" target="_blank"</a>AWS EC2 Instance Configuration + RDP Connection</b>
 
 <!--
 <h2>💻 Software Development Projects:</h2>
