@@ -3,6 +3,7 @@
 <h2> 📄 Certifications</h2>
 
 - <b><a href ="https://learn.microsoft.com/api/credentials/share/en-us/Lise215/B4B63476B3BC77C3?sharingId=BD29596C552163D4" target="_blank">Microsoft IAM Administrator (SC-300)</a></b>
+- <b><a href ="https://www.credly.com/badges/cb09b473-ed62-4265-9f6f-226aeeb403f3" target="_blank">AWS Certified Cloud Practitioner </a></b>
 - <b><a href ="https://www.credly.com/badges/728489a3-3cb6-4840-8e13-947892d761dd" target="_blank">CompTIA Security+ CE</a></b>
 - <b><a href="https://www.credly.com/badges/3ac9a497-9d97-4998-9908-37475c97084b" target="_blank">CompTIA Network+ CE</a><b/>
 
